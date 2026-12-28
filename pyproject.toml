@@ -10,5 +10,8 @@ license = "MIT"
 license-files = ["LICENSE"]
 dynamic = ["version", "description"]
 
+[project.optional-dependencies]
+test = ["tblib>=3.2"]
+
 [project.urls]
 Home = "https://alexandria.sc"
